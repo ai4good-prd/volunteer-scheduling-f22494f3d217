@@ -7,4 +7,4 @@
 ---
 
 Coordinators and shift leads run the kitchen.
-<!-- sources: ["Discovery revision 12"] -->
+<!-- sources: ["Discovery revision 12","Monday’s chat"] -->
